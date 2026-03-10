@@ -1,0 +1,14 @@
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe.config
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.pdb
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\obj\Debug\WindowsService2.ProjectInstaller.resources
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\obj\Debug\WindowsService2.csproj.GenerateResource.cache
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\obj\Debug\WindowsService2.csproj.CoreCompileInputs.cache
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\obj\Debug\WindowsService2.exe
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\obj\Debug\WindowsService2.pdb
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\DataAccesLayer.dll
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\DataAccesLayer.pdb
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\DataAccesLayer.dll.config
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\obj\Debug\WindowsService2.csproj.AssemblyReference.cache
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\obj\Debug\WindowsService2.csproj.CopyComplete

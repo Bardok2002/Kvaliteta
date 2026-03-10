@@ -1,0 +1,24 @@
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\DataAccesLayer.dll
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\DataAccesLayer.pdb
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\DataAccesLayer.dll.config
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\DataAccesLayer.dll
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\DataAccesLayer.pdb
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\bin\Debug\DataAccesLayer.dll.config
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

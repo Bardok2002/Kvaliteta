@@ -1,0 +1,39 @@
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.AssemblyReference.cache
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.CoreCompileInputs.cache
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.dll
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.pdb
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Newtonsoft.Json.xml
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.CopyComplete
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.dll
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.pdb
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.dll.config
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\RestSharp.xml
+C:\Users\anama\source\repos\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.Fody.CopyLocal.cache
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.dll.config
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.dll
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.pdb
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Newtonsoft.Json.xml
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\RestSharp.xml
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.CoreCompileInputs.cache
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.Fody.CopyLocal.cache
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.CopyComplete
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.dll
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.pdb
+C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.dll.config
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.dll
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\DataAccesLayer.pdb
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Bunifu.UI.WinForms.1.5.3.xml
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\Newtonsoft.Json.xml
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\bin\Debug\RestSharp.xml
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.Fody.CopyLocal.cache
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.csproj.CopyComplete
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.dll
+C:\Users\user\Desktop\Kvaliteta zraka u Republici Hrvatskoj 4\Kvaliteta zraka u Republici Hrvatskoj\DataAccesLayer\obj\Debug\DataAccesLayer.pdb

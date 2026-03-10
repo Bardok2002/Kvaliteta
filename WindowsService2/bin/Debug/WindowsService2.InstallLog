@@ -1,0 +1,704 @@
+﻿Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u RH...
+Service Kvaliteta zraka u RH has been successfully installed.
+Creating EventLog source Kvaliteta zraka u RH in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u RH.
+Service Kvaliteta zraka u RH is being removed from the system...
+Service Kvaliteta zraka u RH was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u RH...
+Creating EventLog source Kvaliteta zraka u RH in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Restoring event log to previous state for source Kvaliteta zraka u RH.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u RH...
+Creating EventLog source Kvaliteta zraka u RH in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Restoring event log to previous state for source Kvaliteta zraka u RH.
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u RH.
+Warning: The source Kvaliteta zraka u RH is not registered on the local machine.
+Service Kvaliteta zraka u RH is being removed from the system...
+Service Kvaliteta zraka u RH was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Restoring event log to previous state for source Kvaliteta zraka u Republici Hrvatskoj.
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Warning: The source Kvaliteta zraka u Republici Hrvatskoj is not registered on the local machine.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Restoring event log to previous state for source Kvaliteta zraka u Republici Hrvatskoj.
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Warning: The source Kvaliteta zraka u Republici Hrvatskoj is not registered on the local machine.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: The specified service does not exist as an installed service
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Warning: The source Kvaliteta zraka u Republici Hrvatskoj is not registered on the local machine.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: The specified service does not exist as an installed service
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Restoring event log to previous state for source Kvaliteta zraka u Republici Hrvatskoj.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Restoring event log to previous state for source Kvaliteta zraka u Republici Hrvatskoj.
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Warning: The source Kvaliteta zraka u Republici Hrvatskoj is not registered on the local machine.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Restoring event log to previous state for source Kvaliteta zraka u Republici Hrvatskoj.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Restoring event log to previous state for source Kvaliteta zraka u Republici Hrvatskoj.
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Attempt to stop service Kvaliteta zraka u Republici Hrvatskoj.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Rolling back assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Restoring event log to previous state for source Kvaliteta zraka u Republici Hrvatskoj.
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Uninstalling assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+Removing EventLog source Kvaliteta zraka u Republici Hrvatskoj.
+Service Kvaliteta zraka u Republici Hrvatskoj is being removed from the system...
+Service Kvaliteta zraka u Republici Hrvatskoj was successfully removed from the system.
+Installing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
+Installing service Kvaliteta zraka u Republici Hrvatskoj...
+Service Kvaliteta zraka u Republici Hrvatskoj has been successfully installed.
+Creating EventLog source Kvaliteta zraka u Republici Hrvatskoj in log Application...
+Committing assembly 'C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe'.
+Affected parameters are:
+   i = 
+   logfile = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.InstallLog
+   assemblypath = C:\Users\anama\OneDrive\Radna površina\Kvaliteta zraka u Republici Hrvatskoj\WindowsService2\bin\Debug\WindowsService2.exe
+   logtoconsole = 
